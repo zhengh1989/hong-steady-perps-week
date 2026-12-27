@@ -1,6 +1,6 @@
 {
   "handle": "hong-steady-perps",
-  "bind_order": {
+  "order": {
     "client_order_id": "mf1:mrzwtdv5xk",
     "symbol": "BTC-PERP.HYPERLIQUID",
     "side": "buy",

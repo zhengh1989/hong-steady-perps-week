@@ -28,4 +28,5 @@ Live crypto perpetuals paper-trading bot for the make.fun bounty
 ## Bind
 `node src/bind.ts` places the far-below-touch resting limit bind order
 (client_order_id `mf1:<base32>` deterministic nonce) and writes
-PREDICTED.json at repo root with handle + signed receipt.
+PREDICTED.json at repo root as {"handle", "order", "receipt"} with the
+signed bind receipt.
