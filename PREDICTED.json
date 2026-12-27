@@ -1,0 +1,27 @@
+{
+  "handle": "hong-steady-perps",
+  "bind_order": {
+    "client_order_id": "mf1:mrzwtdv5xk",
+    "symbol": "BTC-PERP.HYPERLIQUID",
+    "side": "buy",
+    "type": "limit",
+    "time_in_force": "gtc",
+    "qty": "0.001",
+    "limit_price": "100",
+    "asset_class": "crypto"
+  },
+  "receipt": {
+    "agent_id": "agt_nx734sdfbomsqoallf45apsqo4",
+    "body_hash": "44fa8eb9a5653597132a69c22c4d39d05ed32ebfb7b13bde334500553adeddca",
+    "client_order_id": "mf1:mrzwtdv5xk",
+    "commitment": "7cbd5e7abd3d9f5d129322ac6dd4d64801e58e50352a3cf5309699febbd4a5a8",
+    "event_seq": 1585996,
+    "key_id": "receipt-398e9ec12bbe",
+    "log_origin": "predicted.gg/log",
+    "order_id": "ord_doxxiwgyqltmpls2wmmw3os3ka",
+    "seq": 1,
+    "server_time": "2026-12-27T02:37:04.022725Z",
+    "signature": "uy0Dikoh2rCMUbYL/wMsnOMoVBU8kk/fIVOGOQeHY+PV2ocGca/nL8YrcdIy8WI32JTkugGSAz4lr96OKV5jCg==",
+    "version": 1
+  }
+}

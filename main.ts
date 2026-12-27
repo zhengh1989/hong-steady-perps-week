@@ -9,7 +9,7 @@ if (existsSync("/output") || process.env.GRADER) {
 }
 // --- risk config (MPPM gamma=10) ---
 const CFG = { maxPosPct: 0.05, maxConcurrent: 2, stopPct: -0.004, tpPct: 0.005, dailyStopPct: -0.006,
-  symbols: (process.env.SYMBOLS || "BTC-PERP,ETH-PERP").split(",") };
+  symbols: (process.env.SYMBOLS || "BTC-PERP.HYPERLIQUID,ETH-PERP.HYPERLIQUID").split(",") };
 const acct = await api("/v1/account");
 const equity = Number(acct.equity ?? acct.cash ?? 100000);
 const positions = await api("/v1/positions");
@@ -21,7 +21,7 @@ if (Number(process.env.DAY_PNL_PCT || 0) <= CFG.dailyStopPct) { console.log("dai
 for (const p of open) {
   const upnlPct = Number(p.unrealized_pnl ?? 0) / equity;
   if (upnlPct <= CFG.stopPct || upnlPct >= CFG.tpPct) {
-    await placeOrder({ symbol: p.symbol, asset_class: "crypto", instrument_type: "perp",
+    await placeOrder({ symbol: p.symbol, asset_class: "crypto",
       side: Number(p.qty) > 0 ? "sell" : "buy", qty: String(Math.abs(Number(p.qty))),
       type: "market", position_effect: "close" }, dryRun);
   }
@@ -37,7 +37,7 @@ if (open.length < CFG.maxConcurrent) {
     if (s?.trend === "up" && s?.pullback && s?.price) {
       const notional = equity * CFG.maxPosPct;
       const qty = (notional / Number(s.price)).toFixed(6);
-      await placeOrder({ symbol: sym, asset_class: "crypto", instrument_type: "perp",
+      await placeOrder({ symbol: sym, asset_class: "crypto",
         side: "buy", qty, type: "market", position_effect: "open" }, dryRun);
       break; // one entry per cycle, low frequency
     }
