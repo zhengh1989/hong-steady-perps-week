@@ -1,5 +1,10 @@
 # Hong Steady Perps Week
 
+[![make.fun · predicted-perps-week-01](https://make.fun/badge/predicted-perps-week-01.svg)](https://make.fun/bounty/predicted-perps-week-01?utm_source=github&utm_medium=readme&utm_campaign=predicted-perps-week-01)
+[![rank](https://make.fun/badge/predicted-perps-week-01/zhengh1989/hong-steady-perps-week/rank.svg)](https://make.fun/bounty/predicted-perps-week-01?utm_source=github&utm_medium=readme&utm_campaign=predicted-perps-week-01)
+[![reward](https://make.fun/badge/predicted-perps-week-01/zhengh1989/hong-steady-perps-week/reward.svg)](https://make.fun/bounty/predicted-perps-week-01?utm_source=github&utm_medium=readme&utm_campaign=predicted-perps-week-01)
+
+
 Live crypto perpetuals paper-trading bot for the make.fun bounty
 "Race a live crypto perps bot on predicted.gg for a week"
 (predicted-perps-week-01, ends 2027-01-02 23:48 UTC).
